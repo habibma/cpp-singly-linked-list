@@ -117,5 +117,5 @@ g++ main.cpp singly_linked_list.cpp -o linked_list
 
 Habib Mote
 Student at 42 Berlin
-- 📫 [LinkedIn]([text](https://www.linkedin.com/in/habib-motavassel/))
-- 💻 [GitHub]([text](https://github.com/habibma))
+- 📫 [LinkedIn](https://www.linkedin.com/in/habib-motavassel/)
+- 💻 [GitHub](https://github.com/habibma)
